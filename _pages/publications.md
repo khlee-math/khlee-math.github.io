@@ -32,9 +32,11 @@ nav_order: 2
 <br>
 <ol reversed>
 
+<li><p> Chul-hee Lee, Kyu-Hwan Lee, and Jinsung Park, <a href="https://arxiv.org/pdf/2611.24948">Character-twisted sums of real quadratic class numbers and a Selberg-type conjecture</a>, arXiv:2611.24948.</p></li>
+
 <li><p> Kymani T. K. Armstrong-Williams, Edward Hirst, Blake Jackson and Kyu-Hwan Lee, <a href="https://arxiv.org/pdf/2610.36179">Mutation-acyclicity in rank four is decidable but not semialgebraic</a>, arXiv:2610.36179.</p></li> 
 
-<li><p>Kyu-Hwan Lee and Euiyong Park, <a href="https://arxiv.org/pdf/2610.32040">Imaginary elements and crystals for quantum groups</a>, arXiv:2610.32040.</p></li>
+<li><p> Kyu-Hwan Lee and Euiyong Park, <a href="https://arxiv.org/pdf/2610.32040">Imaginary elements and crystals for quantum groups</a>, arXiv:2610.32040.</p></li>
 
 <li><p> Xiaoyu Huang, Blake Jackson, Kyu-Hwan Lee, Bjorn Poonen, Rachel Pries, and Shaowu Zhang, <a href="https://arxiv.org/pdf/2608.08538">The Mathieu group M<sub>23</sub> is a Galois group over ℚ</a>, arXiv:2608.08538.</p></li> 
 
@@ -466,6 +468,8 @@ enveloping algebras</a>, J. Algebra <b>217</b> (1999), 461-495.
 <br>
 
 <ul>
+
+<li><p> Chul-hee Lee, Kyu-Hwan Lee, and Jinsung Park, <a href="https://arxiv.org/pdf/2611.24948">Character-twisted sums of real quadratic class numbers and a Selberg-type conjecture</a>, arXiv:2611.24948.</p></li>
 
 <li><p> Xiaoyu Huang, Blake Jackson, Kyu-Hwan Lee, Bjorn Poonen, Rachel Pries, and Shaowu Zhang, <a href="https://arxiv.org/pdf/2608.08538">The Mathieu group M<sub>23</sub> is a Galois group over ℚ</a>, arXiv:2608.08538.</p></li> 
 
