@@ -21,7 +21,7 @@ nav_order: 2
 <li><p><a href="#NT">number theory</a></p></li> 
 <li><p><a href="#CO">combinatorics</a></p></li> 
 <li><p><a href="#MP">mathematical physics</a></p></li>
-<li><p><a href="#CG">complex geometry</a></p></li>
+<li><p><a href="#CG">algebraic and complex geometry</a></p></li>
 <li><p><a href="#NP">non-submitted preprints</a></p></li>
 </ul>
 
@@ -743,10 +743,12 @@ groups</a>, Proc. Roy. Soc. Edinburgh Sect. A <b>136</b> (2006), no. 3, 445-472.
 
 <a id="CG">
 &nbsp;<br> &nbsp;<br> &nbsp;<br>
-<h4>&nbsp; publications -- complex geometry</h4>
+<h4>&nbsp; publications -- algebraic and complex geometry</h4>
 <br>
 
 <ul>
+
+<li><p> Kyu-Hwan Lee and Yilong Zhang, <a href="https://arxiv.org/pdf/2612.49086">An elliptic curve over ℂ(t) of Mordell-Weil rank 76</a>, arXiv:2612.49086.</p></li>
 
 <li><p> Gunhee Cho and Kyu-Hwan Lee, <a href="https://doi.org/10.1007/s00208-023-02735-2">Equivalence of invariant metrics via Bergman kernel on complete noncompact K&auml;hler manifolds</a>, Math. Ann. <b>389</b> (2024), 3809-3839.</p></li>
 
