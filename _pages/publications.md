@@ -32,6 +32,10 @@ nav_order: 2
 <br>
 <ol reversed>
 
+<li><p> Kyu-Hwan Lee and Yilong Zhang, <a href="https://arxiv.org/pdf/2612.49086">An elliptic curve over ℂ(t) of Mordell-Weil rank 76</a>, arXiv:2612.49086.</p></li>
+
+<li><p> Kyu-Hwan Lee, Fedor Levkovich-Maslyuk, Viktor Mirjanić, Challenger Mishra, Thomas Oliver, Kamilla Rekv&eacute;nyi, and Neil Saunders, <a href="https://arxiv.org/pdf/2612.17646">Proof of the abelian quotients conjecture for finite groups</a>, arXiv:2612.17646.</p></li>
+
 <li><p> Chul-hee Lee, Kyu-Hwan Lee, and Jinsung Park, <a href="https://arxiv.org/pdf/2611.24948">Character-twisted sums of real quadratic class numbers and a Selberg-type conjecture</a>, arXiv:2611.24948.</p></li>
 
 <li><p> Kymani T. K. Armstrong-Williams, Edward Hirst, Blake Jackson and Kyu-Hwan Lee, <a href="https://arxiv.org/pdf/2610.36179">Mutation-acyclicity in rank four is decidable but not semialgebraic</a>, arXiv:2610.36179.</p></li> 
@@ -235,6 +239,10 @@ enveloping algebras</a>, J. Algebra <b>217</b> (1999), 461-495.
 
 <ul>
 
+<li><p> Kyu-Hwan Lee and Yilong Zhang, <a href="https://arxiv.org/pdf/2612.49086">An elliptic curve over ℂ(t) of Mordell-Weil rank 76</a>, arXiv:2612.49086.</p></li>
+
+<li><p> Kyu-Hwan Lee, Fedor Levkovich-Maslyuk, Viktor Mirjanić, Challenger Mishra, Thomas Oliver, Kamilla Rekv&eacute;nyi, and Neil Saunders, <a href="https://arxiv.org/pdf/2612.17646">Proof of the abelian quotients conjecture for finite groups</a>, arXiv:2612.17646.</p></li>
+
 <li><p> Kymani T. K. Armstrong-Williams, Edward Hirst, Blake Jackson and Kyu-Hwan Lee, <a href="https://arxiv.org/pdf/2610.36179">Mutation-acyclicity in rank four is decidable but not semialgebraic</a>, arXiv:2610.36179.</p></li> 
 
 <li><p> Xiaoyu Huang, Blake Jackson, Kyu-Hwan Lee, Bjorn Poonen, Rachel Pries, and Shaowu Zhang, <a href="https://arxiv.org/pdf/2608.08538">The Mathieu group M<sub>23</sub> is a Galois group over ℚ</a>, arXiv:2608.08538.</p></li> 
@@ -293,6 +301,8 @@ The case of Galois groups</a>, Res. Math. Sci. <b>13</b> (2026) no. 60.</p></li>
 <h4>&nbsp; publications -- representation theory</h4> <br>
 
 <ul>
+
+<li><p> Kyu-Hwan Lee, Fedor Levkovich-Maslyuk, Viktor Mirjanić, Challenger Mishra, Thomas Oliver, Kamilla Rekv&eacute;nyi, and Neil Saunders, <a href="https://arxiv.org/pdf/2612.17646">Proof of the abelian quotients conjecture for finite groups</a>, arXiv:2612.17646.</p></li>
 
 <li><p> Kymani T. K. Armstrong-Williams, Edward Hirst, Blake Jackson and Kyu-Hwan Lee, <a href="https://arxiv.org/pdf/2610.36179">Mutation-acyclicity in rank four is decidable but not semialgebraic</a>, arXiv:2610.36179.</p></li> 
 
@@ -468,6 +478,8 @@ enveloping algebras</a>, J. Algebra <b>217</b> (1999), 461-495.
 <br>
 
 <ul>
+
+<li><p> Kyu-Hwan Lee and Yilong Zhang, <a href="https://arxiv.org/pdf/2612.49086">An elliptic curve over ℂ(t) of Mordell-Weil rank 76</a>, arXiv:2612.49086.</p></li>
 
 <li><p> Chul-hee Lee, Kyu-Hwan Lee, and Jinsung Park, <a href="https://arxiv.org/pdf/2611.24948">Character-twisted sums of real quadratic class numbers and a Selberg-type conjecture</a>, arXiv:2611.24948.</p></li>
 
